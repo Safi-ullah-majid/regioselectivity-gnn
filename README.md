@@ -21,7 +21,7 @@ This repository is a **proof-of-concept** pipeline for predicting *where* an ele
 The core idea: don't trust the GNN blindly. Every result is benchmarked against a **Fukui-index baseline** — the same physics-based descriptor chemists have used for decades — so any claimed improvement is measured against a real, non-trivial reference point, not against nothing.
 
 <div align="center">
-  <img src="assets/pipeline_diagram.png" alt="AI/ML pipeline for predicting EAS regioselectivity" width="100%">
+  <img src="pipeline_diagram.png" alt="AI/ML pipeline for predicting EAS regioselectivity" width="100%">
   <sub><em>End-to-end pipeline: dataset generation → quantum descriptors → label assignment → graph construction → GNN training → evaluation against the Fukui baseline.</em></sub>
 </div>
 
