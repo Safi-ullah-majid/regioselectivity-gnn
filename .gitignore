@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.ipynb_backup
+
+# Data
+data/*.xyz
+data/*.sdf
+data/*.csv
+runs/
+xyz/
+*.log
+*.out
+
+# Models
+*.pt
+*.pth
+*.h5
+*.hdf5
+best_model.pt
+
+# Results
+results/*.png
+results/*.json
+results/*.txt
+!results/README.md
+
+# xTB
+xtb_install/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env
